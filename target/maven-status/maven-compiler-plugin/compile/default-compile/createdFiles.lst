@@ -1,0 +1,5 @@
+br\com\camarafria\command\ComandoAtuador.class
+br\com\camarafria\command\ComandoDesligarCompressor.class
+br\com\camarafria\command\FilaControlePainel.class
+br\com\camarafria\command\CompressorIoT.class
+br\com\camarafria\command\ComandoLigarCompressor.class
